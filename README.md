@@ -57,8 +57,8 @@ cards its fields can fill:
 
 The back of every card shows the native name and its IPA, a "More about ..." fold (languages, status, every
 flag and emblem, ISO codes, currency, calling code, internet domain) and the sources the card's content came
-from. On the question side, a flag's or emblem's lettering that would give the answer away is painted out;
-the back shows the picture as published.
+from, and, on a flag's or emblem's own card, why the picture looks as it does. On the question side, a flag's
+or emblem's lettering that would give the answer away is painted out; the back shows the picture as published.
 
 The decks are nested: `World in Flashcards::Regions` holds the cards, under a top-level `World in Flashcards`
 whose description lists the data sources.
@@ -88,6 +88,11 @@ automatically** in the deck's options (the Audio section).
 The tap-the-place cards were tested on Anki for desktop, AnkiDroid and AnkiWeb. Night mode is supported.
 
 ## Updating to a new version
+
+**From 2026-11-22 to 2026-12-04, this once:** the 2026-12-04 version adds fields to the note type, so import it with
+**Merge note types** ticked and **Update notes** set to **Always**. Your review history and scheduling are kept,
+and the next sync is a one-way full sync from this computer. With the default options no note is updated, and Anki
+adds an empty second note type. Later versions import with the default options again.
 
 Import the new version's `.apkg` the same way, with the default options. Every note keeps the same identity
 from version to version, so the import **updates** your notes in place: your review history and scheduling
