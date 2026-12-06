@@ -54,6 +54,11 @@ cards its fields can fill:
 | Place -> capital | what is this place's capital? |
 | Place -> flag | what does this place's flag look like? |
 | Place -> map | tap the place on the map |
+| Domain -> place | whose internet domain is this? |
+| Place -> domain | what is this place's internet domain? |
+| Place -> currency | what is this place's currency? |
+| Calling code -> place | whose calling code is this? |
+| Place -> calling code | what is this place's calling code? |
 
 The back of every card shows the native name and its IPA, a "More about ..." fold (languages, status, every
 flag and emblem, ISO codes, currency, calling code, internet domain) and the sources the card's content came
@@ -89,10 +94,11 @@ The tap-the-place cards were tested on Anki for desktop, AnkiDroid and AnkiWeb. 
 
 ## Updating to a new version
 
-**From 2026-11-22 to 2026-12-04, this once:** the 2026-12-04 version adds fields to the note type, so import it with
-**Merge note types** ticked and **Update notes** set to **Always**. Your review history and scheduling are kept,
-and the next sync is a one-way full sync from this computer. With the default options no note is updated, and Anki
-adds an empty second note type. Later versions import with the default options again.
+**From 2026-12-04 or earlier to 2026-12-06, this once:** the 2026-12-06 version adds fields and card types to the
+note type, so import it with **Merge note types** ticked and **Update notes** set to **Always**. Your review
+history and scheduling are kept, and the next sync is a one-way full sync from this computer. With the default
+options no note is updated, and Anki adds an empty second note type. Later versions import with the default
+options again.
 
 Import the new version's `.apkg` the same way, with the default options. Every note keeps the same identity
 from version to version, so the import **updates** your notes in place: your review history and scheduling

@@ -3,6 +3,25 @@
 Each version is a GitHub Release with the deck, its manifest and `capital_points.tsv` attached. Import a new
 version over the old one to update it (see the README).
 
+## 2026-12-06
+
+Still 4,111 notes; every note keeps its identity, so your review history is kept.
+
+- **Five new card types, 1,220 new cards**, for the codes that were only under "More about" until now:
+  - **Internet domain, both ways** (`.se` -> Sweden, Sweden -> `.se`): 490 cards, from 245 notes.
+  - **Currency, from the place** (Sweden -> Swedish krona (SEK)): 246 cards. It asks one way only, as a currency
+    is often shared (the euro by 36 places).
+  - **Calling code, both ways** (`+46` -> Sweden, Sweden -> `+46`): 484 cards, from 242 notes. Where several
+    places share a code (`+7` Russia and Kazakhstan, `+61` Australia, Christmas Island and the Cocos Islands),
+    the back names the others too.
+- **Currency pronunciations:** the currency card's back plays an English recording beside each currency that has
+  one: 128 currencies, on 221 of the 246 cards.
+- **Venezuela's two bolívars are named apart:** Venezuelan sovereign bolívar (VES) and Venezuelan digital bolívar
+  (VED).
+- **Importing this version takes the two options again, this once:** tick "Merge note types" and set "Update
+  notes" to "Always" (see the README).
+- Built from the data repository's tag `deck-2026-12-06`.
+
 ## 2026-12-04
 
 Still 4,111 notes; every note keeps its identity, so your review history is kept.
