@@ -1,15 +1,16 @@
 # World in Flashcards: prebuilt decks
 
 Anki decks of the world's countries, territories and their first-level subdivisions: where each one is, its
-flags and emblems, its capital, and its name in English and in its own language, with pronunciations.
+flags and emblems, its capital, its internet domain, currency and calling code, and its name in English and in
+its own language, with pronunciations.
 
-Each version is a [GitHub Release](https://github.com/world-in-flashcards/decks/releases) with two files
+Each version is a [GitHub Release](https://github.com/world-in-flashcards/decks/releases) with four files
 attached:
 
 - `World_in_Flashcards.apkg` - the deck, to import into Anki;
 - `manifest.json` - every note's code, fields and media files, so the deck can be checked without opening Anki;
-
-and `capital_points.tsv` with its licence note (see [Licence](#licence)).
+- `capital_points.tsv` and `capital_points.README.txt` - the capital points the cards show, and their licence
+  note (see [Licence](#licence)).
 
 ## What the cards look like
 
@@ -42,12 +43,12 @@ it on the place's map.</td></tr>
 
 ## What is in it
 
-One note per region, keyed on its ISO 3166 code (or a GADM code where ISO has none). A note makes only the
-cards its fields can fill:
+One note per region, keyed on its ISO 3166 code; where ISO has none, on a GADM code or a code of the project's
+own (Kosovo's `KOS`). A note makes only the cards its fields can fill:
 
 | card | asks |
 |---|---|
-| Flag -> place (up to three) | which place flies this flag? |
+| Flag -> place (up to five) | which place flies this flag? |
 | Emblem -> place (up to two) | whose coat of arms, seal or logo is this? |
 | Map -> place | which place is highlighted? |
 | Capital -> place | which place has this capital? |
@@ -60,10 +61,11 @@ cards its fields can fill:
 | Calling code -> place | whose calling code is this? |
 | Place -> calling code | what is this place's calling code? |
 
-The back of every card shows the native name and its IPA, a "More about ..." fold (languages, status, every
-flag and emblem, ISO codes, currency, calling code, internet domain) and the sources the card's content came
-from, and, on a flag's or emblem's own card, why the picture looks as it does. On the question side, a flag's
-or emblem's lettering that would give the answer away is painted out; the back shows the picture as published.
+Every back shows a "More about ..." fold (languages, status, every flag and emblem, ISO codes, currency, calling
+code, internet domain) and the sources the card's content came from. A back that answers with a place also shows
+its native name and IPA, and a flag's or emblem's own card says why the picture looks as it does. On the question
+side, a flag's or emblem's lettering that would give the answer away is painted out; the back shows the picture as
+published.
 
 The decks are nested: `World in Flashcards::Regions` holds the cards, under a top-level `World in Flashcards`
 whose description lists the data sources.
@@ -72,7 +74,7 @@ Tags, all under `WiF::`, let you study a part of the world:
 
 - `WiF::continent::africa::western-africa` - UN M49 regions;
 - `WiF::country::France` - a country with its subdivisions and dependencies;
-- `WiF::level::country-or-territory`, `WiF::level::subdivision`;
+- `WiF::level::country-or-territory`, `WiF::level::subdivision`, `WiF::level::other-area` (the West Bank and Gaza);
 - `WiF::region-type::sovereign-state` and the other types;
 - `WiF::feature::landlocked`, `WiF::feature::eponymous` (the capital is named like the place) and others.
 
@@ -97,8 +99,8 @@ The tap-the-place cards were tested on Anki for desktop, AnkiDroid and AnkiWeb. 
 **From 2026-12-04 or earlier to 2026-12-06, this once:** the 2026-12-06 version adds fields and card types to the
 note type, so import it with **Merge note types** ticked and **Update notes** set to **Always**. Your review
 history and scheduling are kept, and the next sync is a one-way full sync from this computer. With the default
-options no note is updated, and Anki adds an empty second note type. Later versions import with the default
-options again.
+options no note is updated, and Anki adds an empty second note type. A later version that changes the note type
+again says so in its release notes; any other imports with the default options.
 
 Import the new version's `.apkg` the same way, with the default options. Every note keeps the same identity
 from version to version, so the import **updates** your notes in place: your review history and scheduling
@@ -121,8 +123,8 @@ code from the manifest), what it says, what it should say, and a source if you h
 
 ## Licence
 
-This project's own work - the card text, the maps, our redrawn flags and emblems, and the deck as a
-compilation - is under the [MIT License](LICENSE), Copyright (c) 2026 Jens Nordmark.
+This project's own work - the card text, the maps and the deck as a compilation - is under the
+[MIT License](LICENSE), Copyright (c) 2026 Jens Nordmark; the pictures it redraws are CC0.
 
 Every map, picture and recording **also keeps its source's own terms**, named under "Sources" on the back of
 its card. In particular:
