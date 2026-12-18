@@ -1,8 +1,8 @@
 # World in Flashcards: prebuilt decks
 
-Anki decks of the world's countries, territories and their first-level subdivisions: where each one is, its
-flags and emblems, its capital, its internet domain, currency and calling code, and its name in English and in
-its own language, with pronunciations.
+Anki decks of the world's countries, territories and their first-level subdivisions, and the second-level
+subdivisions of eight countries: where each one is, its flags and emblems, its capital, its internet domain,
+currency and calling code, and its name in English and in its own language, with pronunciations.
 
 Each version is a [GitHub Release](https://github.com/world-in-flashcards/decks/releases) with four files
 attached:
@@ -62,10 +62,10 @@ own (Kosovo's `KOS`). A note makes only the cards its fields can fill:
 | Place -> calling code | what is this place's calling code? |
 
 Every back shows a "More about ..." fold (languages, status, every flag and emblem, ISO codes, currency, calling
-code, internet domain) and the sources the card's content came from. A back that answers with a place also shows
-its native name and IPA, and a flag's or emblem's own card says why the picture looks as it does. On the question
-side, a flag's or emblem's lettering that would give the answer away is painted out; the back shows the picture as
-published.
+code, internet domain) and the sources the card's content came from. A back that answers with a place also shows its
+native name and IPA, and a flag's or emblem's own card says why the picture looks as it does. The currency card's
+answer and the fold say what the currency is named after, where its article says. On the question side, a flag's or
+emblem's lettering that would give the answer away is painted out; the back shows the picture as published.
 
 The decks are nested: `World in Flashcards::Regions` holds the cards, under a top-level `World in Flashcards`
 whose description lists the data sources.
@@ -74,7 +74,8 @@ Tags, all under `WiF::`, let you study a part of the world:
 
 - `WiF::continent::africa::western-africa` - UN M49 regions;
 - `WiF::country::France` - a country with its subdivisions and dependencies;
-- `WiF::level::country-or-territory`, `WiF::level::subdivision`, `WiF::level::other-area` (the West Bank and Gaza);
+- `WiF::level::country-or-territory`, `WiF::level::subdivision`, `WiF::level::second-level-subdivision`,
+  `WiF::level::other-area` (the West Bank and Gaza);
 - `WiF::region-type::sovereign-state` and the other types;
 - `WiF::feature::landlocked`, `WiF::feature::eponymous` (the capital is named like the place) and others.
 
@@ -96,11 +97,11 @@ The tap-the-place cards were tested on Anki for desktop, AnkiDroid and AnkiWeb. 
 
 ## Updating to a new version
 
-**From 2026-12-04 or earlier to 2026-12-06, this once:** the 2026-12-06 version adds fields and card types to the
-note type, so import it with **Merge note types** ticked and **Update notes** set to **Always**. Your review
-history and scheduling are kept, and the next sync is a one-way full sync from this computer. With the default
-options no note is updated, and Anki adds an empty second note type. A later version that changes the note type
-again says so in its release notes; any other imports with the default options.
+**From 2026-12-06 or earlier to 2026-12-17, this once:** the 2026-12-17 version adds a field to the note type, so
+import it with **Merge note types** ticked and **Update notes** set to **Always**. Your review history and
+scheduling are kept, and the next sync is a one-way full sync from this computer. With the default options no
+note is updated, and Anki adds an empty second note type. A later version that changes the note type again says
+so in its release notes; any other imports with the default options.
 
 Import the new version's `.apkg` the same way, with the default options. Every note keeps the same identity
 from version to version, so the import **updates** your notes in place: your review history and scheduling
@@ -108,7 +109,8 @@ are kept, and no duplicates appear.
 
 - Anki's default is to update a note only from a newer file, and every release is newer than the last.
 - An update overwrites the fields of the notes it updates, so an edit you made to one of them is lost. Put
-  your own notes in a field of your own note type, or keep a copy, if you change cards.
+  your own notes in a field of your own note type, or keep a copy, if you change cards. A tag you added to one
+  of the deck's notes is lost with **Update notes: Always** too.
 - A card new in the release arrives in `World in Flashcards::Regions`, even if you moved the old ones
   elsewhere; cards you moved stay where you put them.
 - A region removed from a release (a unit that was abolished, say) is not deleted from your collection: the

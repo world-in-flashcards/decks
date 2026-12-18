@@ -3,6 +3,48 @@
 Each version is a GitHub Release with the deck, its manifest and `capital_points.tsv` attached. Import a new
 version over the old one to update it (see the README).
 
+## 2026-12-17
+
+4,600 notes (2026-12-06: 4,111); every earlier note keeps its identity, so your review history is kept.
+
+- **A second level of subdivisions, for eight countries: 489 new notes, 2,692 new cards.** Each is a place of
+  its own, with its map, flags and emblems where it has them, capital, names and pronunciations, tagged
+  `WiF::level::second-level-subdivision`:
+  - Belgium's 10 provinces;
+  - France's 96 departments, Paris's among them;
+  - Spain's 43 provinces (those that are not an autonomous community of their own);
+  - Italy's 109 provinces, metropolitan cities, free municipal consortia and autonomous provinces;
+  - Bosnia and Herzegovina's 10 cantons;
+  - the Philippines' 82 provinces;
+  - Bangladesh's 64 districts;
+  - Morocco's 75 provinces and prefectures.
+
+  Where the units nest in the first-level ones, their maps draw the first-level borders heavier; a city that
+  belongs to no unit of the tier is left as a grey gap.
+- **What a currency is named after:** a new field, shown under the answer of the currency card and under the
+  Currency line of "More about": 119 places (the lira after the Roman libra, the córdoba after Francisco
+  Hernández de Córdoba, ...).
+- **Ten more currency cards**, 256 in all: Kosovo (euro), Northern Cyprus (Turkish lira), Abkhazia and South
+  Ossetia (Russian ruble), South Georgia and the South Sandwich Islands and Tristan da Cunha (pound sterling),
+  Transnistria (Transnistrian ruble), Somaliland (Somaliland shilling), Palestine (Israeli new shekel, Jordanian
+  dinar and Egyptian pound) and the Sahrawi Arab Democratic Republic (Algerian dinar and Mauritanian ouguiya).
+  Where ISO 4217 gives a place no currency of its own, the place's own article names the currencies official or
+  in use there.
+- **Flags and emblems made from their originals:** a picture that was a copy of a Commons file is now made from
+  the file its page serves, mostly its SVG. 1,859 picture files change, most of them to a smaller file.
+- **Sources brought up to date:** the citations of the names, capitals and languages on about 1,690 notes, and
+  the picture credits, now as each file's page gives them, on about 330.
+- **Maps:** Greece's regions are drawn from Overture, and Senegal's and Nepal's from OCHA's boundaries; a few
+  other maps change with their new neighbours.
+- **Names:** Western Sahara's four provinces, Nord (Haiti), Luxembourg (country), Limburg (Netherlands) and
+  Isabela (municipality, Puerto Rico) now carry a qualifier, as other places of the same name appeared;
+  Laayoune is spelt as its articles now spell it.
+- **Languages read again from their sources:** the "Also" languages change on 180 notes.
+- **108 capital points placed more precisely**, most by under 2 km; no capital changes.
+- **Importing this version takes the two options again, this once:** tick "Merge note types" and set "Update
+  notes" to "Always" (see the README).
+- Built from the data repository's tag `deck-2026-12-17`.
+
 ## 2026-12-06
 
 Still 4,111 notes; every note keeps its identity, so your review history is kept.
