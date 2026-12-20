@@ -3,6 +3,31 @@
 Each version is a GitHub Release with the deck, its manifest and `capital_points.tsv` attached. Import a new
 version over the old one to update it (see the README).
 
+## 2026-12-19
+
+4,648 notes (2026-12-17: 4,600); every earlier note keeps its identity, so your review history is kept.
+
+- **48 new notes, 184 new cards:**
+  - Côte d'Ivoire's 31 regions and Fiji's 14 provinces, as second-level subdivisions. Eight of Fiji's provinces have
+    no capital card, as no source names a capital for them.
+  - Vojvodina (Serbia), Zanzibar (Tanzania) and the Kurdistan Region (Iraq), tagged `WiF::level::other-area`: areas
+    with a government of their own that are not one of their country's first-level subdivisions in this deck.
+- **Tap-the-place maps:** New Zealand's 17 regions are asked on one map of the country, and the Philippines'
+  provinces on maps that show more of their surroundings. Some of the closer maps gave the answer away.
+- **Emblems:** 17 Cambodian provinces show their official seals, 44 emblems are drawn anew in a simpler style, and 12
+  more come from a freely licensed picture or from FOTW Flags Of The World.
+- **Flags:** new pictures for seven Turkish provinces, Diyala (Iraq), Bago Region (Myanmar), and Siparia and San
+  Juan-Laventille (Trinidad and Tobago).
+- **Maps:** Serbia's districts and Fiji's divisions are drawn from Overture. On the maps of 236 subdivisions, most of
+  them islands, the country's sea is no longer tinted where the tint filled most of the map.
+- **Côte d'Ivoire's districts** say that a decree of 7 January 2026 abolished twelve of the fourteen; they stay in the
+  deck while ISO 3166-2 lists them.
+- **Pronunciations:** 36 more recordings of names and capitals, most of them French. The capitals of Fiji's Eastern,
+  Northern and Western Divisions also have their names in Hindi, with Hindi recordings.
+- **The deck also comes in three parts:** Europe, Asia and Oceania, and Africa and the Americas, each a deck of its own
+  with the same cards as the full deck.
+- Built from the data repository's tag `deck-2026-12-19`.
+
 ## 2026-12-17
 
 4,600 notes (2026-12-06: 4,111); every earlier note keeps its identity, so your review history is kept.

@@ -1,13 +1,16 @@
 # World in Flashcards: prebuilt decks
 
 Anki decks of the world's countries, territories and their first-level subdivisions, and the second-level
-subdivisions of eight countries: where each one is, its flags and emblems, its capital, its internet domain,
+subdivisions of ten countries: where each one is, its flags and emblems, its capital, its internet domain,
 currency and calling code, and its name in English and in its own language, with pronunciations.
 
-Each version is a [GitHub Release](https://github.com/world-in-flashcards/decks/releases) with four files
+Each version is a [GitHub Release](https://github.com/world-in-flashcards/decks/releases) with these files
 attached:
 
 - `World_in_Flashcards.apkg` - the deck, to import into Anki;
+- `World_in_Flashcards_Europe.apkg`, `World_in_Flashcards_Asia_and_Oceania.apkg` and
+  `World_in_Flashcards_Africa_and_the_Americas.apkg` - the same cards in three decks, for studying only a part of the
+  world;
 - `manifest.json` - every note's code, fields and media files, so the deck can be checked without opening Anki;
 - `capital_points.tsv` and `capital_points.README.txt` - the capital points the cards show, and their licence
   note (see [Licence](#licence)).
@@ -67,15 +70,16 @@ native name and IPA, and a flag's or emblem's own card says why the picture look
 answer and the fold say what the currency is named after, where its article says. On the question side, a flag's or
 emblem's lettering that would give the answer away is painted out; the back shows the picture as published.
 
-The decks are nested: `World in Flashcards::Regions` holds the cards, under a top-level `World in Flashcards`
-whose description lists the data sources.
+In the full deck, `World in Flashcards::Regions` holds the cards, under a top-level `World in Flashcards`
+whose description lists the data sources. Each of the three parts is a single deck (see
+[The full deck or a part](#the-full-deck-or-a-part)).
 
 Tags, all under `WiF::`, let you study a part of the world:
 
 - `WiF::continent::africa::western-africa` - UN M49 regions;
 - `WiF::country::France` - a country with its subdivisions and dependencies;
 - `WiF::level::country-or-territory`, `WiF::level::subdivision`, `WiF::level::second-level-subdivision`,
-  `WiF::level::other-area` (the West Bank and Gaza);
+  `WiF::level::other-area` (the West Bank, the Gaza Strip, Vojvodina, Zanzibar and the Kurdistan Region);
 - `WiF::region-type::sovereign-state` and the other types;
 - `WiF::feature::landlocked`, `WiF::feature::eponymous` (the capital is named like the place) and others.
 
@@ -84,21 +88,49 @@ it as a filtered deck.
 
 ## Importing
 
-1. Download `World_in_Flashcards.apkg` from the latest release.
+1. Download `World_in_Flashcards.apkg`, or one of the three parts, from the latest release.
 2. In Anki on a computer: **File > Import**, choose the file, and import with the default options.
 3. Sync, if you study on a phone or on AnkiWeb.
 
-The deck is large (the world deck is about 470 MB, mostly maps and flags), so the first sync takes a while.
+The deck is large (the world deck is about 480 MB, a part about 150 to 170 MB, mostly maps and flags), so the first sync
+takes a while.
 
 Pronunciations play automatically on the cards that have them. To stop that, tick **Don't play audio
 automatically** in the deck's options (the Audio section).
 
 The tap-the-place cards were tested on Anki for desktop, AnkiDroid and AnkiWeb. Night mode is supported.
 
+## The full deck or a part
+
+If you want the whole world, take the full deck. The three parts hold the same cards, each part in a deck of its own:
+
+| part | countries and territories | first-level subdivisions | second-level subdivisions | notes | cards | size |
+|---|---|---|---|---|---|---|
+| World in Flashcards: Europe | 54 | 926 | 266: Belgium, Bosnia and Herzegovina, France, Italy, Spain | 1,247 | 8,160 | 165 MB |
+| World in Flashcards: Asia and Oceania | 90 | 1,236 | 160: Bangladesh, Fiji, the Philippines | 1,489 | 8,392 | 146 MB |
+| World in Flashcards: Africa and the Americas | 136 | 1,667 | 108: Côte d'Ivoire, Morocco, Spain's Canary Islands | 1,912 | 10,777 | 169 MB |
+
+The notes include the five other areas: Vojvodina in Europe; the West Bank, the Gaza Strip and the Kurdistan Region in
+Asia and Oceania; Zanzibar in Africa and the Americas, which also holds Antarctica.
+
+Places are sorted by the UN's regions, each place by where it lies. Three countries on two continents are divided:
+
+- Russia and 62 of its subdivisions are in Europe, the other 27 in Asia and Oceania;
+- Turkey and 77 of its provinces are in Asia and Oceania, the other 4, Istanbul among them, in Europe;
+- Egypt and 25 of its governorates are in Africa and the Americas, the two of Sinai in Asia and Oceania.
+
+Regions and territories overseas are likewise where they lie: Hawaii is in Asia and Oceania, and the Canary Islands and
+Greenland are in Africa and the Americas.
+
+If you start with a part and import the full deck later, nothing is duplicated and your reviews are kept, but the
+part's cards stay in the part's deck. To join them, select them in Anki's browser and choose **Change Deck** to
+`World in Flashcards::Regions`; later updates leave them there. Update with the same file you started with, or with the
+full deck once you have joined them.
+
 ## Updating to a new version
 
-**From 2026-12-06 or earlier to 2026-12-17, this once:** the 2026-12-17 version adds a field to the note type, so
-import it with **Merge note types** ticked and **Update notes** set to **Always**. Your review history and
+**From 2026-12-06 or earlier, this once:** the 2026-12-17 version added a field to the note type, so import this one
+with **Merge note types** ticked and **Update notes** set to **Always**. Your review history and
 scheduling are kept, and the next sync is a one-way full sync from this computer. With the default options no
 note is updated, and Anki adds an empty second note type. A later version that changes the note type again says
 so in its release notes; any other imports with the default options.
