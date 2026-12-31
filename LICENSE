@@ -22,9 +22,6 @@ SOFTWARE.
 
 ---
 
-This licence covers the code in this repository and nothing else.
-
-It does not cover the boundary datasets the tool reads, which are not
-redistributed here and carry their own terms (see the Licensing section of
-README.md), nor any imagery a future version might fetch. Output rendered from
-those datasets inherits their terms, not this one.
+This licence covers this project's own work: the card text, the maps and the
+deck as a compilation. Every map, picture and recording also keeps its
+source's own terms (see the Licence section of README.md).

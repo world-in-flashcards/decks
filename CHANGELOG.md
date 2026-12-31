@@ -3,6 +3,73 @@
 Each version is a GitHub Release with the deck, its manifest and `capital_points.tsv` attached. Import a new
 version over the old one to update it (see the README).
 
+## 2026-12-31
+
+6,081 notes and 32,830 cards (2026-12-19: 4,648 and 27,329); every earlier note keeps its identity, so
+your review history is kept.
+
+New:
+
+- **Currencies: 157 notes, 575 cards**, in `World in Flashcards::Currencies`. They ask the code, the
+  sign and the names of the subunits, such as the cent. The backs show the native names, the places that use it, its issuer
+  and what it is named after.
+- **Oceans, seas, straits and lakes: 408 notes, 816 cards**, in `World in Flashcards::Physical`. Each
+  is asked both ways, on a map: name the highlighted water, and tap the named one. Every lake, lagoon and reservoir of at
+  least 1,000 km² is in it.
+- **868 new places, 4,109 new cards:**
+  - The second-level subdivisions of six more countries, 750 in all: China's 332 prefecture-level divisions, 194
+    provinces of Peru, Nepal's 77 districts, the 65 council areas, counties and districts of Scotland, Wales and Northern
+    Ireland, South Africa's 52 district and metropolitan municipalities, and Rwanda's 30 districts.
+  - 74 other areas, tagged `WiF::level::other-area`: England's 48 ceremonial counties; ten regional bodies of Germany
+    (Bavaria's seven districts, the Palatinate, the Rhineland and Westphalia-Lippe); Tenerife, Gran Canaria, Lanzarote,
+    Fuerteventura, La Palma, La Gomera and El Hierro; Mallorca, Menorca, Ibiza and Formentera; the Val d'Aran, Alsace,
+    Easter Island, Nevis and Abyei.
+  - 44 first-level subdivisions: Hong Kong's 18 districts, Niue's 14 villages, Sri Lanka's nine provinces, Lefke District
+    (Northern Cyprus), Greater Lomé (Togo) and Rose Atoll (American Samoa).
+- **16 new cards on earlier notes:** five of Fiji's provinces have a capital, and Bonaire, Saba,
+  Sint Eustatius, Ascension Island, Saint Helena, and Akrotiri and Dhekelia have a currency.
+- **Three more decks beside the three parts of the world:** More Second-Level Subdivisions (the six countries above),
+  Currencies, and Physical Geography.
+
+Corrected:
+
+- **Sri Lanka's 25 districts** are now tagged `WiF::level::second-level-subdivision`, under the new provinces.
+- **Peru's departments:** six showed the flag or arms of their capital city, and those pictures are dropped: Ayacucho,
+  Cajamarca, Huancavelica, Pasco, Tacna and Tumbes. 15 cards are left empty: Anki's **Tools > Empty Cards**
+  removes them.
+- **Flags and emblems:** on 33 pictures, lettering that gave the answer away is now painted out of the question, among them
+  the flags of Egypt, Andalusia and Bali. Jeju has another emblem, Sancti Spíritus's is drawn anew, and
+  27 explanations are reworded after a check against their sources.
+- **Capitals:** Colombo is added for Sri Lanka and Lobamba for Eswatini; Saipan's is now San Jose, and South Africa's North
+  West has Mafikeng in place of Mahikeng. The capitals of 40 Algerian provinces are also written in Tamazight, and those of
+  eleven departments of Paraguay in Guarani. 135 capital points are placed more precisely, most of them by under 1 km.
+- **Names:** 13 municipalities of North Macedonia have their names in Albanian, Turkish or Romani beside the Macedonian,
+  and Timor-Leste's municipalities have the full Portuguese form. Five places carry a qualifier, as others of the same name
+  appeared: Santa Cruz Province (Argentina), Eastern District (American Samoa), Salyan District (Azerbaijan), Bolívar
+  Province (Ecuador) and North-Western Province (Zambia). The Northern Islands of the Northern Mariana Islands are now
+  called the Northern Islands Municipality.
+- **Types:** seven regional corporations of Trinidad and Tobago are called regions, Swains Island an atoll, and Guantanamo
+  Bay Naval Base a leased territory of Cuba.
+- **Pronunciations:** 26 more recordings and 104 more IPA transcriptions on earlier notes.
+- **Outlines:** China's provinces, Peru's departments, and Bosnia and Herzegovina's entities and cantons are drawn from
+  Overture, and Spain and Fiji have better outlines of their own. Naypyidaw is drawn whole. The Marshall Islands, Kiribati,
+  the Seychelles, the Solomon Islands and Taiwan have the islands they lacked, and 42 countries, most of them islands, are
+  drawn from their own outline on their neighbours' maps too.
+- **Lakes and lagoons:** about 990 earlier maps show lakes they lacked, or lakes with a better outline. Lagoons that were
+  drawn as land are water, such as those of Veneto, Friuli-Venezia Giulia and southern Thailand.
+- **Borders at sea:** the maritime borders of Hawaii, Alaska, the Azores, the Canary Islands and ten more sea zones are
+  drawn on every map that shows them.
+- **Second-level maps of Italy, the Philippines and Morocco:** the map card shows a part of the country, so the
+  subdivisions are larger. The tap card still asks on the whole country.
+
+The Capital Region of Denmark and Region Zealand merge on 1 January 2027; this version still has a card set for each.
+
+Updating: from 2026-12-17 or 2026-12-19, import with the default options. From 2026-12-06 or earlier, tick "Merge note
+types" and set "Update notes" to "Always", this once (see the README). An updated note is replaced whole, so an edit or
+a tag of your own on it is lost.
+
+Built from the data repository's tag `deck-2026-12-31`.
+
 ## 2026-12-19
 
 4,648 notes (2026-12-17: 4,600); every earlier note keeps its identity, so your review history is kept.

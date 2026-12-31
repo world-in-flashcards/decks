@@ -1,23 +1,27 @@
 # World in Flashcards: prebuilt decks
 
 Anki decks of the world's countries, territories and their first-level subdivisions, and the second-level
-subdivisions of ten countries: where each one is, its flags and emblems, its capital, its internet domain,
-currency and calling code, and its name in English and in its own language, with pronunciations.
+subdivisions of 17 countries: where each one is, its flags and emblems, its capital, its internet domain,
+currency and calling code, and its name in English and in its own language, with pronunciations. They also hold the
+world's currencies, and its oceans, seas, straits and largest lakes.
 
 Each version is a [GitHub Release](https://github.com/world-in-flashcards/decks/releases) with these files
 attached:
 
-- `World_in_Flashcards.apkg` - the deck, to import into Anki;
+- `World_in_Flashcards.apkg` - the full deck, to import into Anki;
 - `World_in_Flashcards_Europe.apkg`, `World_in_Flashcards_Asia_and_Oceania.apkg` and
-  `World_in_Flashcards_Africa_and_the_Americas.apkg` - the same cards in three decks, for studying only a part of the
-  world;
+  `World_in_Flashcards_Africa_and_the_Americas.apkg` - the places of one part of the world each;
+- `World_in_Flashcards_More_Second_Level_Subdivisions.apkg` - the second-level subdivisions of six countries that the
+  three decks above do not hold;
+- `World_in_Flashcards_Currencies.apkg` - the currencies alone;
+- `World_in_Flashcards_Physical_Geography.apkg` - the oceans, seas, straits and lakes alone;
 - `manifest.json` - every note's code, fields and media files, so the deck can be checked without opening Anki;
 - `capital_points.tsv` and `capital_points.README.txt` - the capital points the cards show, and their licence
   note (see [Licence](#licence)).
 
 ## What the cards look like
 
-Four cards from the world deck, the question on the left and the answer on the right, rendered from the deck's
+Five cards from the world deck, the question on the left and the answer on the right, rendered from the deck's
 card templates at phone width, without Anki's window around them.
 
 <table>
@@ -46,8 +50,10 @@ it on the place's map.</td></tr>
 
 ## What is in it
 
-One note per region, keyed on its ISO 3166 code; where ISO has none, on a GADM code or a code of the project's
-own (Kosovo's `KOS`). A note makes only the cards its fields can fill:
+Three kinds of note: a place, a currency and a body of water. A note makes only the cards its fields can fill.
+
+**Places.** One note per country, territory, subdivision or other area, keyed on its ISO 3166 code; where ISO has none,
+on a GADM code or a code of the project's own (Kosovo's `KOS`):
 
 | card | asks |
 |---|---|
@@ -70,30 +76,62 @@ native name and IPA, and a flag's or emblem's own card says why the picture look
 answer and the fold say what the currency is named after, where its article says. On the question side, a flag's or
 emblem's lettering that would give the answer away is painted out; the back shows the picture as published.
 
-In the full deck, `World in Flashcards::Regions` holds the cards, under a top-level `World in Flashcards`
-whose description lists the data sources. Each of the three parts is a single deck (see
-[The full deck or a part](#the-full-deck-or-a-part)).
+**Currencies.** One note per currency, 157 in all:
+
+| card | asks |
+|---|---|
+| Code -> currency | which currency has this ISO 4217 code? |
+| Currency -> code | what is this currency's code? |
+| Sign -> currency | whose sign is this? Only where no other currency shares the sign |
+| Fraction -> subunit (up to three) | what is 1/100, or another fraction, of this currency called? |
+| Subunit -> currency (up to three) | which currency is divided into this? Only where no other currency's subunit has the name |
+
+The backs show the native names, the places that use the currency, its issuer, the date it was adopted and, where its
+article says, what it is named after.
+
+**Oceans, seas, straits and lakes.** One note per body of water, 408 in all: the oceans, the seas, gulfs, bays
+and well-known straits, and every lake, lagoon and reservoir of at least 1,000 km²:
+
+| card | asks |
+|---|---|
+| Map -> water | which ocean, body of water or lake is highlighted? |
+| Water -> map | tap it on the map |
+
+The backs show the countries on its shore, the larger water it is part of or flows into, and its area, depth, length or
+surface height where a source gives them. A tap in a smaller sea that lies inside the one asked counts as right.
+
+In the full deck, the places are in `World in Flashcards::Regions`, the currencies in `World in Flashcards::Currencies`
+and the waters in `World in Flashcards::Physical`, under a top-level `World in Flashcards` whose description lists the
+data sources. Each of the other six files is a single deck (see [The full deck or a part](#the-full-deck-or-a-part)).
 
 Tags, all under `WiF::`, let you study a part of the world:
 
 - `WiF::continent::africa::western-africa` - UN M49 regions;
-- `WiF::country::France` - a country with its subdivisions and dependencies;
+- `WiF::country::France` - a country with its subdivisions, its dependencies and the waters on its shore. Where a country
+  has second-level cards, `WiF::country::Belgium::Flemish_Region` is a first-level subdivision with those in it. A lake also
+  has the tags of the subdivisions on its shore;
 - `WiF::level::country-or-territory`, `WiF::level::subdivision`, `WiF::level::second-level-subdivision`,
-  `WiF::level::other-area` (the West Bank, the Gaza Strip, Vojvodina, Zanzibar and the Kurdistan Region);
+  `WiF::level::other-area` (areas that are neither, such as Zanzibar, England's ceremonial counties and Tenerife);
 - `WiF::region-type::sovereign-state` and the other types;
-- `WiF::feature::landlocked`, `WiF::feature::eponymous` (the capital is named like the place) and others.
+- `WiF::feature::landlocked`, `WiF::feature::eponymous` (the capital is named like the place) and others;
+- `WiF::currency-type::national`, `WiF::currency-type::union` (a currency several countries share, such as the euro) and
+  two more, on the currencies;
+- `WiF::physical-type::water::lake`, `WiF::physical-type::water::sea` and the other types, and `WiF::ocean::pacific` and
+  the other oceans, on the waters.
 
 In the browser, search for example `tag:WiF::continent::europe tag:WiF::level::country-or-territory`, then use
 it as a filtered deck.
 
 ## Importing
 
-1. Download `World_in_Flashcards.apkg`, or one of the three parts, from the latest release.
-2. In Anki on a computer: **File > Import**, choose the file, and import with the default options.
-3. Sync, if you study on a phone or on AnkiWeb.
+1. Install Anki on a computer (https://apps.ankiweb.net/).
+2. Download `World_in_Flashcards.apkg`, or one or more of the six smaller decks, from the latest release's page, under
+   **Assets**.
+3. In Anki: **File > Import**, choose the file, and import with the default options.
+4. Sync, if you study on a phone or on AnkiWeb.
 
-The deck is large (the world deck is about 480 MB, a part about 150 to 170 MB, mostly maps and flags), so the first sync
-takes a while.
+The decks are large (the world deck is about 577 MB, each of the three parts of the world
+147 to 169 MB, mostly maps and flags), so the first sync takes a while.
 
 Pronunciations play automatically on the cards that have them. To stop that, tick **Don't play audio
 automatically** in the deck's options (the Audio section).
@@ -102,16 +140,30 @@ The tap-the-place cards were tested on Anki for desktop, AnkiDroid and AnkiWeb. 
 
 ## The full deck or a part
 
-If you want the whole world, take the full deck. The three parts hold the same cards, each part in a deck of its own:
+If you want the whole world, take the full deck: it holds everything the six smaller decks do. Each of those is a deck of
+its own, and no card is in two of them. The places of each part of the world:
 
-| part | countries and territories | first-level subdivisions | second-level subdivisions | notes | cards | size |
-|---|---|---|---|---|---|---|
-| World in Flashcards: Europe | 54 | 926 | 266: Belgium, Bosnia and Herzegovina, France, Italy, Spain | 1,247 | 8,160 | 165 MB |
-| World in Flashcards: Asia and Oceania | 90 | 1,236 | 160: Bangladesh, Fiji, the Philippines | 1,489 | 8,392 | 146 MB |
-| World in Flashcards: Africa and the Americas | 136 | 1,667 | 108: Côte d'Ivoire, Morocco, Spain's Canary Islands | 1,912 | 10,777 | 169 MB |
+| deck | countries and territories | first-level subdivisions | second-level subdivisions | other areas | notes | cards | size |
+|---|---|---|---|---|---|---|---|
+| World in Flashcards: Europe | 54 | 926 | 266: Belgium, Bosnia and Herzegovina, France, Italy, Spain | 65 | 1,311 | 8,445 | 169 MB |
+| World in Flashcards: Asia and Oceania | 90 | 1,254 | 185: Bangladesh, Fiji, the Philippines, Sri Lanka | 4 | 1,533 | 8,601 | 147 MB |
+| World in Flashcards: Africa and the Americas | 136 | 1,668 | 108: Côte d'Ivoire, Morocco, Spain's Canary Islands | 10 | 1,922 | 10,832 | 169 MB |
 
-The notes include the five other areas: Vojvodina in Europe; the West Bank, the Gaza Strip and the Kurdistan Region in
-Asia and Oceania; Zanzibar in Africa and the Americas, which also holds Antarctica.
+And the rest:
+
+| deck | holds | notes | cards | size |
+|---|---|---|---|---|
+| World in Flashcards: More Second-Level Subdivisions | China's 332 prefecture-level divisions, 194 provinces of Peru, Nepal's 77 districts, the 65 council areas, counties and districts of Scotland, Wales and Northern Ireland, South Africa's 52 district and metropolitan municipalities, Rwanda's 30 districts | 750 | 3,561 | 68 MB |
+| World in Flashcards: Currencies | the currencies | 157 | 575 | 3 MB |
+| World in Flashcards: Physical Geography | the oceans, seas, straits and lakes | 408 | 816 | 23 MB |
+
+The other areas are:
+
+- in Europe, England's 48 ceremonial counties, Germany's ten regional bodies above the district (Bavaria's seven
+  districts, the Palatinate, the Rhineland and Westphalia-Lippe), four of the Balearic Islands, the Val d'Aran, Alsace and
+  Vojvodina;
+- in Asia and Oceania, the West Bank, the Gaza Strip, the Kurdistan Region and Easter Island;
+- in Africa and the Americas, seven of the Canary Islands, Zanzibar, Nevis and Abyei. (Antarctica is in this deck too.)
 
 Places are sorted by the UN's regions, each place by where it lies. Three countries on two continents are divided:
 
@@ -119,32 +171,46 @@ Places are sorted by the UN's regions, each place by where it lies. Three countr
 - Turkey and 77 of its provinces are in Asia and Oceania, the other 4, Istanbul among them, in Europe;
 - Egypt and 25 of its governorates are in Africa and the Americas, the two of Sinai in Asia and Oceania.
 
-Regions and territories overseas are likewise where they lie: Hawaii is in Asia and Oceania, and the Canary Islands and
-Greenland are in Africa and the Americas.
+Regions and territories overseas are likewise where they lie: Hawaii and Easter Island are in Asia and Oceania, and the
+Canary Islands and Greenland are in Africa and the Americas.
 
-If you start with a part and import the full deck later, nothing is duplicated and your reviews are kept, but the
-part's cards stay in the part's deck. To join them, select them in Anki's browser and choose **Change Deck** to
-`World in Flashcards::Regions`; later updates leave them there. Update with the same file you started with, or with the
-full deck once you have joined them.
+If you start with a smaller deck and import the full deck later, nothing is duplicated and your reviews are kept, but the
+smaller deck's cards stay in it. To join them, select them in Anki's browser and choose **Change Deck** to
+`World in Flashcards::Regions` (`::Currencies` for the currencies, `::Physical` for the waters); later updates leave them
+there. Update with the same files you started with, or with the full deck once you have joined them.
 
 ## Updating to a new version
 
-**From 2026-12-06 or earlier, this once:** the 2026-12-17 version added a field to the note type, so import this one
+Import the new version of the file you have, with the default options:
+
+- **the full deck**: the new full deck. New places arrive in `World in Flashcards::Regions`, the currencies and the waters
+  in `::Currencies` and `::Physical` beside it;
+- **one or more of the three parts of the world**: the new file of each. They keep the second-level subdivisions they had.
+  Those of China, Nepal, Peru, Rwanda, South Africa and the United Kingdom, the currencies and the waters are not in them:
+  import the other three files too if you want them;
+- if you have the full deck, do not import a smaller file for what is new: its new cards would arrive in the smaller deck.
+
+Every note keeps the same identity from version to version, so the import **updates** your notes in place: your review
+history and scheduling are kept, and no duplicates appear.
+
+**From 2026-12-06 or earlier, this once:** the 2026-12-17 version added a field to the note type for places, so import
 with **Merge note types** ticked and **Update notes** set to **Always**. Your review history and
-scheduling are kept, and the next sync is a one-way full sync from this computer. With the default options no
-note is updated, and Anki adds an empty second note type. A later version that changes the note type again says
-so in its release notes; any other imports with the default options.
+scheduling are kept, and the next sync is a one-way full sync from this computer: sync your other devices before the
+import, and choose **Upload to AnkiWeb** when Anki asks. With the default options none of your
+notes is updated, and the new ones arrive under a second note type. The 2026-12-31 version adds two
+note types, for the currencies and the waters, and changes no field of the old one, so from 2026-12-17 or later the
+default options are right. A later version that changes a note type's fields says so in its release notes.
 
-Import the new version's `.apkg` the same way, with the default options. Every note keeps the same identity
-from version to version, so the import **updates** your notes in place: your review history and scheduling
-are kept, and no duplicates appear.
+Anki remembers the options of your last import. If you used the two above, untick **Merge note types** and set
+**Update notes** back to **If newer** at the next import: those are the default options.
 
-- Anki's default is to update a note only from a newer file, and every release is newer than the last.
-- An update overwrites the fields of the notes it updates, so an edit you made to one of them is lost. Put
-  your own notes in a field of your own note type, or keep a copy, if you change cards. A tag you added to one
-  of the deck's notes is lost with **Update notes: Always** too.
-- A card new in the release arrives in `World in Flashcards::Regions`, even if you moved the old ones
+- Anki's default is to update a note only from a newer file, and every release is newer than the last. A note you changed
+  after a release was made keeps your change, and that release does not update it.
+- Any other note is replaced whole: an edit you made to one of its fields is lost, and so is a tag you added to it. Keep
+  what you write yourself in notes of your own, not in the deck's.
+- A card new in the release arrives in the deck its file names, even if you moved the old ones
   elsewhere; cards you moved stay where you put them.
+- A card whose picture was dropped, because it was not the place's own, is left empty: **Tools > Empty Cards** removes it.
 - A region removed from a release (a unit that was abolished, say) is not deleted from your collection: the
   changelog lists it, and you can delete it yourself.
 
@@ -164,8 +230,8 @@ Every map, picture and recording **also keeps its source's own terms**, named un
 its card. In particular:
 
 - **Non-commercial only.** Some sources allow only non-commercial use: GADM's boundary data (from which many
-  subdivision maps are drawn) and the drawings from FOTW Flags Of The World. Do not sell the deck or use it
-  commercially.
+  subdivision maps are drawn), Marine Regions' IHO Sea Areas (CC BY-NC-SA, from which many
+  seas are drawn) and the drawings from FOTW Flags Of The World. Do not sell the deck or use it commercially.
 - **Share-alike.** The maps of Austria's and Greenland's subdivisions are CC BY-SA (from the Government of
   Austria's data via GADM, and from geoBoundaries' Wikipedia-derived file for Greenland), as are the flags and
   emblems whose own licence is CC BY-SA.
@@ -189,7 +255,11 @@ its card. In particular:
 - OCHA Common Operational Datasets, administrative boundaries (COD-AB), via HDX - CC BY-IGO -
   https://data.humdata.org/
 - World Bank Official Boundaries - CC BY 4.0 - https://datacatalog.worldbank.org/
-- Marine Regions, Maritime Boundaries (EEZ) v12 - CC BY 4.0 - https://www.marineregions.org/
+- Marine Regions: Maritime Boundaries (EEZ) v12, Global Oceans and Seas v1 and the gazetteer - CC BY 4.0; IHO
+  Sea Areas v3 - CC BY-NC-SA 4.0 - https://www.marineregions.org/
+- SeaVoX Salt and Fresh Water Body Gazetteer v19, British Oceanographic Data Centre, through Marine Regions -
+  CC BY 4.0
+- HydroLAKES 1.0, Messager et al. (2016) - CC BY 4.0 - https://www.hydrosheds.org/products/hydrolakes
 
 **Flags and emblems**
 - Wikimedia Commons and Wikipedia, government websites, and FOTW Flags Of The World - each picture's file,
