@@ -3,6 +3,37 @@
 Each version is a GitHub Release with the deck, its manifest and `capital_points.tsv` attached. Import a new
 version over the old one to update it (see the README).
 
+## 2027-01-01
+
+6,133 notes and 32,934 cards (2026-12-31: 6,081 and 32,830); every earlier note keeps its identity, so your review
+history is kept.
+
+New:
+
+- **52 more waters, 104 cards:** 51 lakes and lagoons, most of them well known though under 1,000 km², such as the Dead
+  Sea, Lake Geneva, Loch Ness, Lake Biwa and the Venetian Lagoon, and the Kara Strait.
+
+Corrected:
+
+- **Saint Kitts and Nevis, Papua New Guinea and Honduras:** Saint Kitts and Nevis has a better coastline on all its maps,
+  the map of Papua New Guinea shows its small islands, and the Swan Islands are drawn as part of the Bay Islands.
+- **Waters:** the Strait of Malacca and the Savu Sea are part of the Indian Ocean, and nine others name the sea they
+  are part of, such as the Gulf of Suez (the Red Sea). Four lakes are now called salt lakes, and eleven waters have
+  their native name.
+- **The United Kingdom:** the 65 council areas, counties and districts are said to be of Scotland, Wales or Northern
+  Ireland.
+- **Tap-the-place maps:** 80 more of them show where in the world the place is.
+- **Sources:** the maps of the United Kingdom and Papua New Guinea credit every source they are drawn from, and
+  the credits of many pictures name the author or the site more clearly.
+
+The Capital Region of Denmark and Region Zealand merge on 1 January 2027; this version still has a card set for each.
+
+Updating: from 2026-12-17 or later, import with the default options. From 2026-12-06 or earlier, tick "Merge note
+types" and set "Update notes" to "Always", this once (see the README). An updated note is replaced whole, so an edit or
+a tag of your own on it is lost.
+
+Built from the data repository's tag `deck-2027-01-01`.
+
 ## 2026-12-31
 
 6,081 notes and 32,830 cards (2026-12-19: 4,648 and 27,329); every earlier note keeps its identity, so

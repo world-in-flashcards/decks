@@ -89,8 +89,8 @@ emblem's lettering that would give the answer away is painted out; the back show
 The backs show the native names, the places that use the currency, its issuer, the date it was adopted and, where its
 article says, what it is named after.
 
-**Oceans, seas, straits and lakes.** One note per body of water, 408 in all: the oceans, the seas, gulfs, bays
-and well-known straits, and every lake, lagoon and reservoir of at least 1,000 km²:
+**Oceans, seas, straits and lakes.** One note per body of water, 460 in all: the oceans, the seas, gulfs, bays
+and well-known straits, every lake, lagoon and reservoir of at least 1,000 km², and well-known smaller ones:
 
 | card | asks |
 |---|---|
@@ -130,7 +130,7 @@ it as a filtered deck.
 3. In Anki: **File > Import**, choose the file, and import with the default options.
 4. Sync, if you study on a phone or on AnkiWeb.
 
-The decks are large (the world deck is about 577 MB, each of the three parts of the world
+The decks are large (the world deck is about 580 MB, each of the three parts of the world
 147 to 169 MB, mostly maps and flags), so the first sync takes a while.
 
 Pronunciations play automatically on the cards that have them. To stop that, tick **Don't play audio
@@ -155,7 +155,7 @@ And the rest:
 |---|---|---|---|---|
 | World in Flashcards: More Second-Level Subdivisions | China's 332 prefecture-level divisions, 194 provinces of Peru, Nepal's 77 districts, the 65 council areas, counties and districts of Scotland, Wales and Northern Ireland, South Africa's 52 district and metropolitan municipalities, Rwanda's 30 districts | 750 | 3,561 | 68 MB |
 | World in Flashcards: Currencies | the currencies | 157 | 575 | 3 MB |
-| World in Flashcards: Physical Geography | the oceans, seas, straits and lakes | 408 | 816 | 23 MB |
+| World in Flashcards: Physical Geography | the oceans, seas, straits and lakes | 460 | 920 | 26 MB |
 
 The other areas are:
 
